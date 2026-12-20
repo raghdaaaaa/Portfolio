@@ -1,0 +1,19 @@
+{
+  "name": "Code Reset — Study Workspace",
+  "short_name": "Code Reset",
+  "description": "Your personal coding study workspace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17151D",
+  "theme_color": "#17151D",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
